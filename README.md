@@ -1,8 +1,9 @@
 # ZetaLis: a rotation-invariant statistic equidistributed with LIS, in Lean 4
 
 This repository is a Lean 4 + Mathlib formalization of the paper *A rotation-invariant statistic
-on permutations equidistributed with the longest increasing subsequence*. It contains only the
-Lean library and the files needed to build it.
+on permutations equidistributed with the longest increasing subsequence* (Darius, 2026). It
+contains the Lean library, the files needed to build it, and an expository write-up with the
+full proofs (`writeup/`).
 
 ## The result
 
@@ -136,6 +137,16 @@ modules such as `ZetaLis.PermOps`.
 | `ZetaLis/Imported.lean`, `MainTheorem.lean`, `Equidistribution.lean` | Theorems B and A from the facts above, first stated as explicit hypotheses |
 | `ZetaLis/Count.lean`, `GammaWeight.lean`, `PermOps.lean` | The facet count and contingency tables; the weight `γ` alone; Corollary C |
 
-Docstrings cite the numbering of the paper where they say so ("Lemma 8.1 of the paper"). Elsewhere
-they cite the expository write-up that accompanies the paper, in which Theorems 2, 3 and 4 are the
-paper's Theorems A, B and 5.1.
+## Write-up and numbering
+
+`writeup/zeta_lis_writeup.pdf` (source `writeup/zeta_lis_writeup.md`) proves everything that the
+formalization proves, including the results that the paper cites from the literature, and
+describes the formalization in its Section 14. Docstrings cite the numbering of the paper where
+they say so ("Lemma 8.1 of the paper"), and the numbering of the write-up everywhere else.
+Appendix C of the write-up relates the two numberings. For example, Theorems 2, 3 and 4 of the
+write-up are the paper's Theorems A, B and 5.1, and its Theorem 5 is the paper's Corollary C.
+
+## License
+
+The code and the write-up are released under the Apache License 2.0 (`LICENSE`), the license of
+Mathlib.
